@@ -1,7 +1,57 @@
 {
  "title": "Currency & Yield Reports",
- "built": "2026-11-21 14:57",
+ "built": "2026-12-01 03:10",
  "reports": [
+  {
+   "slug": "2026-11-27",
+   "week_start": "2026-11-23",
+   "week_end": "2026-11-27",
+   "year": "2026",
+   "n_days": 5,
+   "n_tail": 0,
+   "tail_dates": [],
+   "ext_date": "2026-11-27",
+   "ext_ret": 0.21682575710717522,
+   "ext_rank": 87.6984126984127,
+   "ext_flag": "",
+   "week_cum": 0.4242352873570887,
+   "px_start": 50.59,
+   "px_end": 50.787,
+   "lo": -0.03074350061908815,
+   "hi": 0.23696155482831216,
+   "pct": 5,
+   "fallback": true,
+   "curve_day": "2026-11-27",
+   "curve_prev": "2026-11-25",
+   "chg_2y": 7.91,
+   "chg_10y": 9.02,
+   "chg_30y": 9.79,
+   "n_news": 20,
+   "headlines": [
+    {
+     "title": "U.S. Dollar to Turkish Lira - USD/TRY Exchange Rate Chart",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsa0MzUmE0Yl92QXRTTTA3UFY2ZUhKOWZqLW1HVzZvdUp1YzdwbHd6a2t0OTV0X0tpeTZjSlJ2NllYLU1ONkZTNE9VQVJlODIxYV9IeXVIdkFfY25fTHln?oc=5",
+     "region": "Turkey",
+     "date": "2026-11-27"
+    },
+    {
+     "title": "US Fed rate hike: Why is the central bank turning hawkish as markets brace for more hikes?",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQLWRoSmpBREFkZFVpM3ZhN1BoYVgtb0szUVVwTzNEYko0TmZSOVhiZUJ6MWg2bDRIenVtQm05dDRZNFNLRDZRQ3RPa1Q3SlpDbF92X0dHVzFMM3AxdHpMYnpTWTNFVHM5MXV4TWVEbnc2TTR4X0ZvRDRHekxRZ1BuQ1FTY1p2UzBKS3ZkNE9pUWFGUlJDemd5SGs2VDRtMFhjT3FVaDZUMDVkV1NIa2dTMGVmUlYtWmtZQkpWQ0dvN3AyWW1WSk16U1JsNDZyQ2I3TXF2WUJqLW9KcDBOWnfSAeQBQVVfeXFMT2FKVDV3TUcxZTVqSzVLY2lHMHZsaE5WUTI5cVdFZ3RDQUV0V2ZsdWRWbHdmeV9yNTdlZWN0X25uT2ZfMFZxbF9RcGdNUmdtZHEyRlc0RURveDhvb0lUVVNhb1JOaEZtTm5mZWV1em5EU09VTmFpYXEydElDS3d0aC00blFNbkdPNGhfRm1kSkN5enlzdDZ3cUxBQzVyaUdDODE2TWVhaWgzbXRxUURkV25QbV9faWVFemdFam1Yako3enJyMXZJR0lPN2F2VjlIb215VGk2WGFvR01taHhDR01QVXpJ?oc=5",
+     "region": "US",
+     "date": "2026-11-27"
+    },
+    {
+     "title": "US Treasury yields decline despite rising PCE inflation and strong GDP growth",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWWVLdzNtMUxKT2JYeUZad2pYcG5BV3JVLU1jX2RyYlhmWjV3NGVUanVhd2tWcVo3Z1h3Qk85TXFCLTExNHNnUDcxRjctNGZaS0NNNWhrLS1tQ0IyajlBY0VNa1UwaGFpTDA2V19hME9qbWFKQUhydC1lOEFSN3VHMzMzZ1o4RDVpMHAwaDdXVThpMU9xSDR1eEgxZkwyYjA4U0hNUUpiSXlqbkdhZ2NvRmdwcmxjNHpzN09oTl81aWFvZEhx?oc=5",
+     "region": "US",
+     "date": "2026-11-27"
+    }
+   ],
+   "direction": "up",
+   "verdict": "No tail days. The largest move was Fri 27 Nov at +0.217%, the 88th percentile, against a 95th percentile of +0.237%.",
+   "generated": "2026-12-01 03:10",
+   "url": "reports/2026-11-27/index.html"
+  },
   {
    "slug": "2026-11-20",
    "week_start": "2026-11-16",
