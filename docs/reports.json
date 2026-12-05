@@ -1,7 +1,57 @@
 {
  "title": "Currency & Yield Reports",
- "built": "2026-12-01 03:10",
+ "built": "2026-12-05 22:21",
  "reports": [
+  {
+   "slug": "2026-12-04",
+   "week_start": "2026-11-30",
+   "week_end": "2026-12-04",
+   "year": "2026",
+   "n_days": 5,
+   "n_tail": 0,
+   "tail_dates": [],
+   "ext_date": "2026-12-04",
+   "ext_ret": 0.2237927906930448,
+   "ext_rank": 90.47619047619048,
+   "ext_flag": "",
+   "week_cum": 0.4126391141519914,
+   "px_start": 50.812,
+   "px_end": 50.997,
+   "lo": -0.029537818870475352,
+   "hi": 0.23696155482831216,
+   "pct": 5,
+   "fallback": true,
+   "curve_day": "2026-12-03",
+   "curve_prev": "2026-12-02",
+   "chg_2y": 0.02,
+   "chg_10y": 1.0,
+   "chg_30y": -1.18,
+   "n_news": 20,
+   "headlines": [
+    {
+     "title": "Turkish Lira: Reserve losses keep Lira under pressure against US Dollar - Commerzbank",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZnpsX2xjOUhEdktJMFgtVmZpbnMyWXFGSEo0RUltd0kxZnRLVTJUSlpqcTU1akZFOHhSUnRLMTR0TWJVczhLLV9mRkttWEtYRkh0YVk4cG9sY1hpVzRXelpmc09VdEhlemN3azNPQk1GZGhuaU9FQmplTVdqNjFneFBoZktNUk93LW9TRV9tUkxsNW9Jcl9lemxVRDlGOHI4VjRJYlRWV3lWZ2FmcmQ5eVZDbENiaFU?oc=5",
+     "region": "Turkey",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "Turkish Lira: December rate cut remains unlikely despite easing inflation pressures - ING",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPY0tIVmktVEVaTnpqM05jenF4MzRWS3RmYmF1OWtPbUFQQkU5eHh6N0NVRE5PUXdoLXBhZGsxZEdlcndTXzUwMGhONVZ0YlZaT182S3FsVEQ4WlJldmVUX2dIUzNhOUpKa3Mwa05iUzhHejlkQl9oODBuTmdlTHpQVWR3bGdycElIdFRxUVMyOFp2LU9OelhFdURIYkFTcUJDSE1HdXVSWElONTNFWkxCcEdlaDRsSFcxaFBiZXNvZlRWTGMzNkI1NGFDZnl4RU93amp2RExNTHg?oc=5",
+     "region": "Turkey",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "Turkey’s central bank has sold $41.2 bln in foreign currency since onset of fund crisis",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSjVaRUhYQmxqVVFjUC1uTVZQNWdENnV4WFlSMXNyRzl3ai1IQ1pNTk1CODMtY1o4QTh2c0cxd1J3TWlORWZHbGxDc1hTckJqYVdsNVNfWmY3WDd3QWNoNkFnblpyaXhDdVd4aHJYdGlleGxsb2lzWmdlTzRjUlJFeGRJbjZjVjRBMURNSFhveFJtaTlKeEZEOS01dk5sYnRQRjJLVFpmSm5acGtaRG5wQXZTYzZiWG9ROW1iTVlkWWRyeEFtZkHSAcsBQVVfeXFMUHpWb002dndvQWl4aEZFUTlTT1AtbUMzUEI5UGVsN1VYbjZiV21FcHdoSTAySE1sUC1uYXZ0MW1nT25qQ0xrNlFXb0M5V3MtMnhuMG84VXluYkZtM2lxeklyX1o1RTFEVlYtZHJzQWdmN0tLd1dYUmhUekpJaGF3WHVNbV9SUmlWNmZieWw0TWRtY1d4Mi1xdkVSYXNDOEZKeF9WTHVjSWtLTjZZNERfc1NXN2RZbnpiWWZNWGpDM2R5UmlLaHE4a2hTYXc?oc=5",
+     "region": "Turkey",
+     "date": "2026-12-04"
+    }
+   ],
+   "direction": "up",
+   "verdict": "No tail days. The largest move was Fri 4 Dec at +0.224%, the 90th percentile, against a 95th percentile of +0.237%.",
+   "generated": "2026-12-05 22:15",
+   "url": "reports/2026-12-04/index.html"
+  },
   {
    "slug": "2026-11-27",
    "week_start": "2026-11-23",
