@@ -1,7 +1,57 @@
 {
  "title": "Currency & Yield Reports",
- "built": "2026-12-05 22:21",
+ "built": "2026-12-13 22:30",
  "reports": [
+  {
+   "slug": "2026-12-11",
+   "week_start": "2026-12-07",
+   "week_end": "2026-12-11",
+   "year": "2026",
+   "n_days": 5,
+   "n_tail": 0,
+   "tail_dates": [],
+   "ext_date": "2026-12-11",
+   "ext_ret": 0.21308839498437315,
+   "ext_rank": 86.90476190476191,
+   "ext_flag": "",
+   "week_cum": 0.41094339855631823,
+   "px_start": 51.021,
+   "px_end": 51.207,
+   "lo": -0.029537818870475352,
+   "hi": 0.23696155482831216,
+   "pct": 5,
+   "fallback": true,
+   "curve_day": "2026-12-11",
+   "curve_prev": "2026-12-10",
+   "chg_2y": -3.99,
+   "chg_10y": -5.1,
+   "chg_30y": -2.79,
+   "n_news": 20,
+   "headlines": [
+    {
+     "title": "Gold and silver rebound as crude oil, U.S. dollar and Treasury yields retreat – Kitco AM Report",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeFlJd1AwdG5rUWJWb2xONGVzLU02Wi1wZnJ5SlFJbVEzWlE5bzJwTlRlV0U5Rm5fUmFjLW45RFdocm9QWlc1eXBCY0hFTzYteTlwbHlHcjZ0X0dnQ3p1QkNrV093clpZRkVxUTk5LUxYOXJyTTEzcHYtc05ZeFlkaUs0LTI4Z3Y2aXZjaUptdlBwVFVSMmdoZTZvaGRVMG42c0JVMjFkYkRZeUNkNEdNa1ppbVZVZFFV?oc=5",
+     "region": "US",
+     "date": "2026-12-11"
+    },
+    {
+     "title": "U.S. Dollar to Turkish Lira - USD/TRY Exchange Rate Chart",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsa0MzUmE0Yl92QXRTTTA3UFY2ZUhKOWZqLW1HVzZvdUp1YzdwbHd6a2t0OTV0X0tpeTZjSlJ2NllYLU1ONkZTNE9VQVJlODIxYV9IeXVIdkFfY25fTHln?oc=5",
+     "region": "Turkey",
+     "date": "2026-12-11"
+    },
+    {
+     "title": "Gold rises on softer oil and yields, set for weekly loss on Fed rate-hike bets",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTUM2WFdfYjAyMDJ2eGczZTl6bmpRLV8tZXBoUW9FczNGMHZOQ1ItNDFibDZWY0VLVjNtWFh1WU5mODI0VEdkZzdpSGdIaDMzMU56UFpoSmRlMEVBbHFyTl9TRFhrNVFZanNCQV96ejNaSVVuMFlMdFVzdnJscDRnUldGMEFxMTIyaThBUzMzaldzclRVWHozeTY1alF1Y2x5LWlSeDZaTUN3WTRndjRNUHFqTXhidmYwWVE?oc=5",
+     "region": "US",
+     "date": "2026-12-11"
+    }
+   ],
+   "direction": "up",
+   "verdict": "No tail days. The largest move was Fri 11 Dec at +0.213%, the 87th percentile, against a 95th percentile of +0.237%.",
+   "generated": "2026-12-13 22:29",
+   "url": "reports/2026-12-11/index.html"
+  },
   {
    "slug": "2026-12-04",
    "week_start": "2026-11-30",

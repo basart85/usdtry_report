@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>USD/TRY week to 11 Dec 2026 · Currency &amp; Yield Reports</title>
+<meta name="description" content="No tail days. The largest move was Fri 11 Dec at +0.213%, the 87th percentile, against a 95th percentile of +0.237%.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://basart85.github.io/usdtry_report/reports/2026-12-11/">
+<meta property="og:title" content="USD/TRY week to 11 Dec 2026 · Currency &amp; Yield Reports">
+<meta property="og:description" content="No tail days. The largest move was Fri 11 Dec at +0.213%, the 87th percentile, against a 95th percentile of +0.237%.">
+<meta property="og:image" content="https://basart85.github.io/usdtry_report/reports/2026-12-11/preview.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="USD/TRY daily returns for the week to 2026-12-11 against last year&#x27;s percentile band">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="USD/TRY week to 11 Dec 2026 · Currency &amp; Yield Reports">
+<meta name="twitter:description" content="No tail days. The largest move was Fri 11 Dec at +0.213%, the 87th percentile, against a 95th percentile of +0.237%.">
+<meta name="twitter:image" content="https://basart85.github.io/usdtry_report/reports/2026-12-11/preview.png">
+<link rel="canonical" href="https://basart85.github.io/usdtry_report/reports/2026-12-11/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column, a summary strip, then three numbered-by-question sections (returns → tails → rates) */
+:root {
+  --bg: #f6f7f9;
+  --panel: #ffffff;
+  --ink: #14181f;
+  --ink-2: #4a5160;
+  --ink-3: #7a8191;
+  --rule: #e1e4ea;
+  --grid: #eceef2;
+  --band: rgba(42, 120, 214, 0.08);
+  --s-main: #2a78d6;      /* series 1: event day / last week */
+  --try: #c0392b;         /* Turkish lira event-day curve */
+  --s-prev: #9aa3b2;      /* comparison day, recessive */
+  --s-hist: #c3d6ee;      /* history histogram */
+  --up: #d95926;          /* tail high / rates up */
+  --down: #256abf;        /* tail low / rates down */
+  --pill-bg: #fdeee7;
+  --pill-ink: #a8401a;
+  --pill2-bg: #eef1f5;
+  --pill2-ink: #4a5160;
+  --f-display: "IBM Plex Sans Condensed", "Arial Narrow", system-ui, sans-serif;
+  --f-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #111418; --panel: #191d23; --ink: #eef1f5; --ink-2: #b4bbc8; --ink-3: #868e9c;
+    --rule: #2a3039; --grid: #232830; --band: rgba(57, 135, 229, 0.12);
+    --s-main: #4f95ea; --try: #f0705f; --s-prev: #6b7483; --s-hist: #2d4a6e; --up: #ef7a46; --down: #5598e7;
+    --pill-bg: #3a2218; --pill-ink: #f3a37f; --pill2-bg: #252b33; --pill2-ink: #b4bbc8;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #111418; --panel: #191d23; --ink: #eef1f5; --ink-2: #b4bbc8; --ink-3: #868e9c;
+  --rule: #2a3039; --grid: #232830; --band: rgba(57, 135, 229, 0.12);
+  --s-main: #4f95ea; --try: #f0705f; --s-prev: #6b7483; --s-hist: #2d4a6e; --up: #ef7a46; --down: #5598e7;
+  --pill-bg: #3a2218; --pill-ink: #f3a37f; --pill2-bg: #252b33; --pill2-ink: #b4bbc8;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font-family: var(--f-body); font-size: 15px; line-height: 1.55; margin: 0; }
+.wrap { max-width: 960px; margin: 0 auto; padding-inline: 20px; padding-block: 36px 56px; display: grid; gap: 40px; }
+header { display: grid; gap: 10px; }
+.eyebrow { font-family: var(--f-mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+h1 { font-family: var(--f-display); font-weight: 600; font-size: clamp(28px, 5vw, 40px); line-height: 1.1; margin: 0; text-wrap: balance; }
+h2 { font-family: var(--f-display); font-weight: 600; font-size: 22px; margin: 0; text-wrap: balance; }
+.lede { color: var(--ink-2); max-width: 68ch; margin: 0; }
+.verdict { font-size: 17px; max-width: 68ch; margin: 0; }
+.verdict b { font-weight: 600; }
+.stats { display: flex; flex-wrap: wrap; gap: 1px; background: var(--rule); border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; }
+.stat { background: var(--panel); padding: 14px 16px; display: grid; gap: 2px; min-width: 0; flex: 1 1 150px; }
+.stat .k { font-size: 12px; color: var(--ink-3); letter-spacing: .02em; }
+.stat .v { font-family: var(--f-mono); font-size: 20px; font-variant-numeric: tabular-nums; }
+.stat .s { font-size: 12px; color: var(--ink-2); }
+section { display: grid; gap: 14px; min-width: 0; }
+.sub { color: var(--ink-2); margin: 0; max-width: 72ch; font-size: 14px; }
+.chart { background: var(--panel); border: 1px solid var(--rule); border-radius: 8px; padding: 14px 14px 8px; position: relative; height: 320px; min-width: 0; }
+.chart.short { height: 240px; }
+.grid2 { display: grid; grid-template-columns: 1fr; gap: 14px; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; color: var(--ink-2); }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.sw { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+.sw.line { height: 3px; border-radius: 2px; }
+.sw.dash { height: 0; border-top: 2px dashed var(--ink-3); border-radius: 0; }
+.tbl { overflow-x: auto; border: 1px solid var(--rule); border-radius: 8px; background: var(--panel); }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { padding: 9px 12px; text-align: right; white-space: nowrap; border-bottom: 1px solid var(--rule); }
+th { font-weight: 500; font-size: 12px; color: var(--ink-3); letter-spacing: .02em; background: var(--panel); }
+th:first-child, td:first-child { text-align: left; }
+tr:last-child td { border-bottom: 0; }
+td.num { font-family: var(--f-mono); font-variant-numeric: tabular-nums; }
+.pill { display: inline-block; font-size: 12px; font-weight: 500; padding: 1px 8px; border-radius: 999px; background: var(--pill2-bg); color: var(--pill2-ink); }
+.pill.hot { background: var(--pill-bg); color: var(--pill-ink); }
+.note { border-left: 3px solid var(--up); padding: 8px 14px; background: var(--panel); border-radius: 0 6px 6px 0; font-size: 14px; color: var(--ink-2); max-width: 80ch; }
+.notes { font-size: 13px; color: var(--ink-2); display: grid; gap: 6px; max-width: 80ch; }
+.notes p { margin: 0; }
+#method { display: grid; gap: 8px; }
+.mono { font-family: var(--f-mono); }
+.news { display: grid; gap: 0; border: 1px solid var(--rule); border-radius: 8px; background: var(--panel); }
+.news li { list-style: none; display: grid; grid-template-columns: 92px 1fr; gap: 4px 14px; padding: 12px 16px; border-bottom: 1px solid var(--rule); }
+.news li:last-child { border-bottom: 0; }
+.news ol { margin: 0; padding: 0; }
+.news .d { font-family: var(--f-mono); font-size: 12px; color: var(--ink-3); padding-top: 3px; }
+.news .body { display: grid; gap: 3px; min-width: 0; }
+.news a { color: var(--ink); font-weight: 500; text-decoration: none; border-bottom: 1px solid var(--rule); }
+.news a:hover, .news a:focus-visible { border-bottom-color: var(--s-main); color: var(--s-main); outline: none; }
+.news .why { font-size: 13px; color: var(--ink-2); }
+.news .meta { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 12px; color: var(--ink-3); }
+.tag { font-size: 11px; font-weight: 500; padding: 0 7px; border-radius: 999px; border: 1px solid var(--rule); color: var(--ink-2); }
+.tag.us { border-color: var(--s-main); color: var(--s-main); }
+.tag.tr { border-color: var(--up); color: var(--up); }
+@media (max-width: 520px) { .news li { grid-template-columns: 1fr; } }
+.rel { display: inline-flex; align-items: center; gap: 6px; font-family: var(--f-mono); font-size: 11px; color: var(--ink-2); }
+.rel .bar { width: 64px; height: 6px; border-radius: 3px; background: var(--grid); overflow: hidden; display: inline-block; }
+.rel .bar i { display: block; height: 100%; background: var(--s-main); border-radius: 3px; }
+.rel .rk { font-weight: 500; color: var(--ink); }
+.terms { font-size: 12px; color: var(--ink-3); }
+details.more { display: grid; gap: 10px; }
+details.more > summary { cursor: pointer; font-size: 14px; color: var(--ink-2); padding: 6px 0; }
+details.more > summary:focus-visible { outline: 2px solid var(--s-main); outline-offset: 2px; border-radius: 4px; }
+details.more .news { margin-top: 10px; opacity: .92; }
+.promptq { font-size: 13px; color: var(--ink-2); border-left: 3px solid var(--s-main); padding: 6px 12px; background: var(--panel); border-radius: 0 6px 6px 0; max-width: 80ch; }
+@media (min-width: 760px) { .grid2 { grid-template-columns: 3fr 2fr; } }
+</style>
+<style>
+.site-nav { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 10; background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(6px); border-bottom: 1px solid var(--rule); }
+.site-nav .in { max-width: 960px; margin: 0 auto; padding-inline: 20px; padding-block: 10px; display: flex; flex-wrap: wrap;
+  gap: 6px 16px; align-items: center; font-size: 14px; }
+.site-nav a { color: var(--ink-2); text-decoration: none; }
+.site-nav a:hover, .site-nav a:focus-visible { color: var(--ink); text-decoration: underline; outline: none; }
+.site-nav .home { font-weight: 600; color: var(--ink); }
+.site-nav .pn { margin-left: auto; display: flex; gap: 14px; }
+.site-nav .off { color: var(--ink-3); opacity: .5; }
+.dl { max-width: 960px; margin: 0 auto; padding-inline: 20px; padding-block: 0 56px; display: grid; gap: 12px; }
+.dl h2 { font-family: var(--f-display); font-weight: 600; font-size: 17px; margin: 0; }
+.dl ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 1px; background: var(--rule);
+  border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; }
+.dl li { background: var(--panel); padding: 9px 14px; display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; font-size: 14px; }
+.dl li a { color: var(--ink); font-family: var(--f-mono); font-size: 13px; overflow-wrap: anywhere; }
+.dl li span { color: var(--ink-3); font-size: 12px; }
+.dl .thumbs { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+.dl .thumbs a { display: block; background: var(--panel); border: 1px solid var(--rule); border-radius: 8px; padding: 6px; }
+.dl .thumbs img { display: block; width: 100%; height: auto; border-radius: 4px; background: #fff; }
+</style>
+</head><body>
+<nav class="site-nav" aria-label="Site"><div class="in"><a class="home" href="../../index.html">Currency &amp; Yield Reports</a><a href="../../index.html#archive">All reports</a><span class="pn"><a href="../2026-12-04/index.html" title="30 Nov – 4 Dec 2026">← Older: 30 Nov – 4 Dec 2026</a><span class="off">Newer</span></span></div></nav>
+<div class="wrap">
+  <header>
+    <div class="eyebrow" id="eyebrow"></div>
+    <h1>USD/TRY tail days and the US zero curve</h1>
+    <p class="lede" id="lede"></p>
+  </header>
+
+  <p class="verdict" id="verdict"></p>
+  <div class="stats" id="stats"></div>
+
+  <section>
+    <h2>Last week's daily returns</h2>
+    <p class="sub" id="weekSub"></p>
+    <div class="legend">
+      <span><i class="sw" style="background:var(--s-main)"></i>Daily log return</span>
+      <span><i class="sw" style="background:var(--up)"></i>Outside the band (tail day)</span>
+      <span><i class="sw" style="background:var(--band);outline:1px solid var(--rule)"></i>5th–95th percentile band of last year</span>
+    </div>
+    <div class="chart short"><canvas id="weekChart" aria-label="Last week daily returns versus last year's percentile band"></canvas></div>
+  </section>
+
+  <section>
+    <h2>How the week compares with the last year</h2>
+    <p class="sub" id="histSub"></p>
+    <div class="legend">
+      <span><i class="sw" style="background:var(--s-hist)"></i>Daily returns, last year (count)</span>
+      <span><i class="sw dash"></i>5th / 95th percentile</span>
+      <span><i class="sw" style="background:var(--s-main);border-radius:50%"></i>Last week's days</span>
+    </div>
+    <div class="chart short"><canvas id="histChart" aria-label="Histogram of last year's daily returns with last week's days marked"></canvas></div>
+    <div class="tbl"><table id="weekTable"></table></div>
+  </section>
+
+  <section>
+    <h2>Days of excess returns</h2>
+    <div id="excessNote"></div>
+    <div class="tbl"><table id="excessTable"></table></div>
+  </section>
+
+  <div id="curves"></div>
+
+  <section id="newsSec" hidden>
+    <h2 id="newsH">Headlines around the event day</h2>
+    <p class="sub" id="newsSub"></p>
+    <div class="news"><ol id="newsList"></ol></div>
+    <details class="more" id="newsMoreBox" hidden><summary id="newsMoreSum"></summary>
+      <div class="news"><ol id="newsMore"></ol></div></details>
+    <p class="sub" id="newsSrc" style="font-size:12px"></p>
+  </section>
+
+  <section class="notes">
+    <h2 style="font-size:17px">Method and data</h2>
+    <div id="method"></div>
+  </section>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script>
+const P = {"generated": "2026-12-13 22:29", "week_start": "2026-12-07", "week_end": "2026-12-11", "hist_start": "2025-12-10", "hist_end": "2026-12-04", "n_hist": 252, "pct": 5, "lo": -0.029537818870475352, "hi": 0.23696155482831216, "hist_mean": 0.07155225986838303, "hist_sd": 0.09054869847506612, "week_cum": 0.41094339855631823, "rows": [{"date": "2026-12-07", "dow": "Mon", "px": 51.021, "ret": 0.04705052136437793, "rank": 55.55555555555556, "rank_wd": 72.0, "n_wd": 50, "flag": ""}, {"date": "2026-12-08", "dow": "Tue", "px": 51.036, "ret": 0.0293953381110601, "rank": 27.77777777777778, "rank_wd": 21.568627450980394, "n_wd": 51, "flag": ""}, {"date": "2026-12-09", "dow": "Wed", "px": 51.073, "ret": 0.07247157766583356, "rank": 73.01587301587301, "rank_wd": 92.3076923076923, "n_wd": 52, "flag": ""}, {"date": "2026-12-10", "dow": "Thu", "px": 51.098, "ret": 0.048937566430673485, "rank": 57.936507936507944, "rank_wd": 70.0, "n_wd": 50, "flag": ""}, {"date": "2026-12-11", "dow": "Fri", "px": 51.207, "ret": 0.21308839498437315, "rank": 86.90476190476191, "rank_wd": 48.97959183673469, "n_wd": 49, "flag": ""}], "hist_bins": [[-0.2762991302762696, 1], [-0.258693504803853, 0], [-0.24108787933143638, 0], [-0.22348225385901976, 0], [-0.20587662838660314, 0], [-0.18827100291418652, 0], [-0.1706653774417699, 0], [-0.15305975196935329, 0], [-0.13545412649693667, 0], [-0.11784850102452005, 1], [-0.10024287555210343, 0], [-0.08263725007968681, 3], [-0.06503162460727019, 2], [-0.04742599913485357, 0], [-0.02982037366243695, 9], [-0.01221474819002033, 10], [0.005390877282396289, 18], [0.02299650275481291, 35], [0.04060212822722953, 68], [0.05820775369964615, 31], [0.07581337917206277, 9], [0.09341900464447939, 5], [0.111024630116896, 5], [0.12863025558931263, 2], [0.14623588106172924, 2], [0.16384150653414586, 4], [0.18144713200656248, 7], [0.1990527574789791, 3], [0.21665838295139572, 13], [0.23426400842381234, 14], [0.25186963389622896, 3], [0.2694752593686456, 2], [0.2870808848410622, 1], [0.3046865103134788, 1], [0.32229213578589544, 0], [0.33989776125831206, 2], [0.3575033867307287, 0], [0.3751090122031453, 0], [0.3927146376755619, 0], [0.41032026314797854, 1]], "bin_w": 0.01760562547241662, "flagged": [], "fallback": true, "curves": [{"event": "2026-12-11", "prev": "2026-12-10", "day": "2026-12-11", "shifted": false, "curve_prev": [[0.08333333333333333, 4.244637290305084], [0.125, 4.274005147238497], [0.16666666666666666, 4.332727927205265], [0.25, 4.31315558291211], [0.3333333333333333, 4.420779781385244], [0.5, 4.489237765965999], [1.0, 4.647463511980668], [1.5, 4.704028050494735], [2.0, 4.726531224557869], [2.5, 4.710606752274773], [3.0, 4.694805713695943], [3.5, 4.697709167898274], [4.0, 4.705282686141713], [4.5, 4.715585912461839], [5.0, 4.726629477099446], [5.5, 4.7398148208640105], [6.0, 4.7565842845871265], [6.5, 4.774886202745115], [7.0, 4.792606696025985], [7.5, 4.809059921127836], [8.0, 4.825271563719413], [8.5, 4.841639324094567], [9.0, 4.858573146934104], [9.5, 4.876496774873823], [10.0, 4.895849381743666], [10.5, 4.917936811980024], [11.0, 4.943509935662971], [11.5, 4.972169879058703], [12.0, 5.003507392632693], [12.5, 5.03710002309175], [13.0, 5.072509254524349], [13.5, 5.109277603598666], [14.0, 5.146925677822142], [14.5, 5.184949229772458], [15.0, 5.222816265897472], [15.5, 5.259964297332219], [16.0, 5.295797853099014], [16.5, 5.329686413392101], [17.0, 5.360962962032084], [17.5, 5.388923401249987], [18.0, 5.412827116037602], [18.5, 5.431899014994132], [19.0, 5.445333403482021], [19.5, 5.4523000543637545], [20.0, 5.45195282098841], [20.5, 5.4477399993500555], [21.0, 5.443657739390507], [21.5, 5.439620239572099], [22.0, 5.435540463786795], [22.5, 5.431329886013116], [23.0, 5.426898271632985], [23.5, 5.4221534954995505], [24.0, 5.417001397840126], [24.5, 5.411345679968989], [25.0, 5.405087842583289], [25.5, 5.398127170119393], [26.0, 5.390360765248671], [26.5, 5.3816836380783295], [27.0, 5.3719888549691435], [27.5, 5.36116775206446], [28.0, 5.349110218605907], [28.5, 5.33570505485831], [29.0, 5.320840408939994], [29.5, 5.304404296012557], [30.0, 5.286285202100263]], "curve_day": [[0.08333333333333333, 4.244637290305084], [0.125, 4.274005147238497], [0.16666666666666666, 4.332727927205265], [0.25, 4.3229419944816], [0.3333333333333333, 4.420779781385244], [0.5, 4.499015565474188], [1.0, 4.637459588916949], [1.5, 4.673439687051871], [2.0, 4.686629986439691], [2.5, 4.675999209274385], [3.0, 4.66545562154828], [3.5, 4.6661926442823605], [4.0, 4.668352829835487], [4.5, 4.671704161286499], [5.0, 4.676011144461499], [5.5, 4.687518040759412], [6.0, 4.708549059976452], [6.5, 4.732775940973739], [7.0, 4.753676139068304], [7.5, 4.769670323654342], [8.0, 4.784208175277108], [8.5, 4.798120718689445], [9.0, 4.81226382041185], [9.5, 4.827520910098136], [10.0, 4.844806116715622], [10.5, 4.865436122021408], [11.0, 4.889830946758815], [11.5, 4.917572023712215], [12.0, 4.948230762615907], [12.5, 4.981365544230462], [13.0, 5.016518684158201], [13.5, 5.0532133477346575], [14.0, 5.090950423272707], [14.5, 5.129205386590334], [15.0, 5.167425217263569], [15.5, 5.205025457956041], [16.0, 5.241387543519879], [16.5, 5.275856566764801], [17.0, 5.30773969249875], [17.5, 5.336305479224861], [18.0, 5.360784415826983], [18.5, 5.380371023918282], [19.0, 5.394227908211431], [19.5, 5.4014921478017754], [20.0, 5.401284398891044], [20.5, 5.397121841878461], [21.0, 5.393101798420051], [21.5, 5.389153360886159], [22.0, 5.38520490677037], [22.5, 5.381183865134648], [23.0, 5.377016512923158], [23.5, 5.372627800089931], [24.0, 5.36794120329933], [24.5, 5.362878608680533], [25.0, 5.3573602247624486], [25.5, 5.3513045272884785], [26.0, 5.3446282381196735], [26.5, 5.33724634087053], [27.0, 5.3290721362810825], [27.5, 5.320017340600119], [28.0, 5.309992230420875], [28.5, 5.298905837454444], [29.0, 5.286666196627315], [29.5, 5.273180650623319], [30.0, 5.258356213535547]], "tenors": ["1M", "3M", "6M", "1Y", "2Y", "3Y", "5Y", "7Y", "10Y", "20Y", "30Y"], "std_t": [0.08333333333333333, 0.25, 0.5, 1, 2, 3, 5, 7, 10, 20, 30], "std_prev": [4.2446, 4.3132, 4.4892, 4.6475, 4.7265, 4.6948, 4.7266, 4.7926, 4.8958, 5.452, 5.2863], "std_day": [4.2446, 4.3229, 4.499, 4.6375, 4.6866, 4.6655, 4.676, 4.7537, 4.8448, 5.4013, 5.2584], "chg_bp": [0.0, 0.98, 0.98, -1.0, -3.99, -2.94, -5.06, -3.89, -5.1, -5.07, -2.79], "try": {"prev": "2026-12-10", "day": "2026-12-11", "tenors": ["3M", "6M", "1Y", "2Y", "3Y", "4Y", "5Y", "7Y", "10Y"], "years": [0.25, 0.5, 1.0, 2.0, 3.0, 4.0, 5.0, 7.0, 10.0], "prev_vals": [39.3146, 40.4099, 41.8014, 42.4215, 41.5143, 40.0267, 38.4234, 35.5651, 32.5613], "day_vals": [38.3336, 40.0058, 41.8727, 42.2432, 40.8869, 39.2427, 37.7673, 35.5903, 33.7059], "chg_bp": [-98.1, -40.41, 7.13, -17.83, -62.74, -78.4, -65.61, 2.52, 114.46], "spread_pts": [33.916, 35.404, 37.126, 37.445, 36.111, 34.461, 32.98, 30.722, 28.742], "extrapolated": [false, false, false, false, false, false, false, false, true], "folders": ["try_curve_2026-12-10", "try_curve_2026-12-11"], "synthetic": false, "comp": "annual", "comp_label": "annually compounded"}}], "comp": "continuously compounded", "fx_label": "ECB euro reference rates (≈14:15 CET) via the Frankfurter API", "curve_label": "U.S. Treasury par curve (CMT), bootstrapped to zero rates", "news": {"window": "2026-12-07 to 2026-12-11", "summary": "", "source_note": "Collected automatically from Google News (17), GDELT (3) out of 1109 candidate headlines; ranked by topic keywords, closeness to the event day, outlet and how many sources carried the story. Notes are the articles' own descriptions.", "items": [{"date": "2026-12-11", "region": "US", "kind": "Macro", "source": "Kitco", "via": "Google News", "title": "Gold and silver rebound as crude oil, U.S. dollar and Treasury yields retreat – Kitco AM Report", "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeFlJd1AwdG5rUWJWb2xONGVzLU02Wi1wZnJ5SlFJbVEzWlE5bzJwTlRlV0U5Rm5fUmFjLW45RFdocm9QWlc1eXBCY0hFTzYteTlwbHlHcjZ0X0dnQ3p1QkNrV093clpZRkVxUTk5LUxYOXJyTTEzcHYtc05ZeFlkaUs0LTI4Z3Y2aXZjaUptdlBwVFVSMmdoZTZvaGRVMG42c0JVMjFkYkRZeUNkNEdNa1ppbVZVZFFV?oc=5", "why": "", "score": 8.0, "sim_up": 0.1239, "sim_down": 0.1618, "relevance": 0.1239, "lean": -0.0379, "matched": ["energy", "strengthen", "dollar", "yield"], "rel_rank": 1, "selected": true}, {"date": "2026-12-11", "region": "Turkey", "kind": "Macro", "source": "FOREX.com", "via": "Google News", "title": "U.S. Dollar to Turkish Lira - USD/TRY Exchange Rate Chart", "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsa0MzUmE0Yl92QXRTTTA3UFY2ZUhKOWZqLW1HVzZvdUp1YzdwbHd6a2t0OTV0X0tpeTZjSlJ2NllYLU1ONkZTNE9VQVJlODIxYV9IeXVIdkFfY25fTHln?oc=5", "why": "", "score": 6.0, "sim_up": 0.1236, "sim_down": 0.1243, "relevance": 0.1236, "lean": -0.0007, "matched": ["dollar", "lira", "us", "turkey"], "rel_rank": 2, "selected": true}, {"date": "2026-12-11", "region": "US", "kind": "Macro", "source": "Kitco", "via": "Google News", "title": "Gold rises on softer oil and yields, set for weekly loss on Fed rate-hike bets", "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTUM2WFdfYjAyMDJ2eGczZTl6bmpRLV8tZXBoUW9FczNGMHZOQ1ItNDFibDZWY0VLVjNtWFh1WU5mODI0VEdkZzdpSGdIaDMzMU56UFpoSmRlMEVBbHFyTl9TRFhrNVFZanNCQV96ejNaSVVuMFlMdFVzdnJscDRnUldGMEFxMTIyaThBUzMzaldzclRVWHozeTY1alF1Y2x5LWlSeDZaTUN3WTRndjRNUHFqTXhidmYwWVE?oc=5", "why": "", "score": 8.0, "sim_up": 0.1203, "sim_down": 0.0987, "relevance": 0.1203, "lean": 0.0216, "matched": ["rise", "energy", "loss", "yield"], "rel_rank": 3, "selected": true}, {"date": "2026-12-11", "region": "Turkey", "kind": "Macro", "source": "Bybit", "via": "Google News", "title": "Convert 100 TRY (Turkish Lira) to USDY (Ondo U.S. Dollar Yield)", "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XOF9WQTRnQlduMHR1b2U5MC1wbVJiVXJ1VHhvWHRrN19rUVllWXpfek1CWi1lZWpteFhqTUdqeVpoOWUtdE11bkFyd0V1d2F3Q1lueVJ0czlCTGUta2c?oc=5", "why": "", "score": 6.5, "sim_up": 0.1061, "sim_down": 0.1048, "relevance": 0.1061, "lean": 0.0013, "matched": ["lira", "dollar", "yield", "us"], "rel_rank": 4, "selected": true}, {"date": "2026-12-11", "region": "US", "kind": "Macro", "source": "marketscreener.com", "via": "Google News", "title": "TREASURIES-US Treasury yields fall as oil drop eases inflation worries", "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeEo4SVlDUEpNMG9sNUFORlMyS25lekgwT0ZEMGFXOU1ObE5nS0tXcHlLQktTY003YklJaG16eEo0dWZ6LXQyVW1HY1E2NlFMYmJiOTdaNExFUjl1U3pVTjNTWUJzUDI4amxnVnlqRFZJWFlUWWlkTE9nYWJ0NXBDcXJfWWtiUjFfalNSWlBoSGtkR1dPVFJDdVd2eEVvSWcxamFpUUZXeGlhQ2xvdWxHeUtJdmhtLWFjNHdYMmxBYno?oc=5", "why": "", "score": 8.0, "sim_up": 0.1025, "sim_down": 0.1858, "relevance": 0.1025, "lean": -0.0833, "matched": ["energy", "yield", "fall", "us"], "rel_rank": 5, "selected": true}, {"date": "2026-12-09", "region": "US", "kind": "Macro", "source": "ktrh.iheart.com", "via": "GDELT", "title": "Federal Reserve Raises Rates , Hints At More Rate Hikes In 2027 | NewsRadio 740 KTRH", "url": "https://ktrh.iheart.com/featured/houston-texas-news/content/2026-12-09-federal-reserve-raises-rates-hints-at-more-rate-hikes-in-2027/", "why": "", "score": 7.0, "sim_up": 0.0917, "sim_down": 0.0991, "relevance": 0.0917, "lean": -0.0074, "matched": ["hike", "rate", "rate hike", "fed"], "rel_rank": 6, "selected": false}, {"date": "2026-12-11", "region": "US", "kind": "Macro", "source": "Finance & Commerce", "via": "Google News", "title": "Treasury yield curve signals slowdown risk after Fed rate hike", "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRmY5R010anZDOWFsRFNaWkVwcXhpelo2ZjdHWU13eVA0SzIxM2NMT09MdTc4RnM2X3RMc1NuMWRneFB6V0lnLTJfTkxFbGN4QTM2N3VDdHFqbHYwazdHX1gxRGxhck1ZV05Ja3FHRXBTUGc2LTRZYURTY0RDUEhRbHJNdE1OZ01laWYxSVhR?oc=5", "why": "", "score": 8.0, "sim_up": 0.09, "sim_down": 0.0878, "relevance": 0.09, "lean": 0.0022, "matched": ["yield", "rate hike", "hike", "signal"], "rel_rank": 7, "selected": false}, {"date": "2026-12-11", "region": "Turkey", "kind": "Macro", "source": "Investing.com India", "via": "Google News", "title": "Turkey central bank raises 2026 inflation forecast to 29.5% By Investing.com", "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY2hlQmZDZzF4dEV4ZUFsTDE5ZVBSUjZtNlNhS2tnMENQdWRzaUMxLVZMT0xwazF6ekZkd1NoMjRxaW1uUl8yekRFcjVETEZJSjd1bG9RLTFCX21yLWxwNFkwU0FYQjFaRGJza3VLbHRRTlFTN1pwYzdaTnQ3aWFJeXVZV2x1NU1SYWMzb0hQN29fN2VRXy1IclhJeW1PMk5YdERuRGxlVFZELWRuRDU1Z2VrSDk0dUEwX3c?oc=5", "why": "", "score": 5.5, "sim_up": 0.0777, "sim_down": 0.1503, "relevance": 0.0777, "lean": -0.0726, "matched": ["turkey", "hike", "inflation", "turkey centralbank"], "rel_rank": 8, "selected": false}, {"date": "2026-12-09", "region": "US", "kind": "Macro", "source": "aol.com", "via": "GDELT", "title": "The Federal Reserve Raises Interest Rates Again , With More Hikes Expected in 2027", "url": "https://www.aol.com/articles/federal-raises-interest-rates-again-222701000.html", "why": "Fed officials now see at least two more increases next year. Here's what Chairman Kevin Warsh said about inflation, housing, and the stock market.", "score": 7.0, "sim_up": 0.0762, "sim_down": 0.0894, "relevance": 0.0762, "lean": -0.0132, "matched": ["fed", "hike", "rate hike", "inflation"], "rel_rank": 9, "selected": false}, {"date": "2026-12-11", "region": "Turkey", "kind": "Macro", "source": "Turkish Minute", "via": "Google News", "title": "Fitch cuts Turkey’s growth forecasts, raises inflation projections", "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTWNKZUxabXF2MXozTTY3ZHF6YWh3WnhLcTVhZkl2YzZvbUhXVzlNeU9RUnoxcnY5VjQ5U3hwbUM4ajlLaFdJTnZ2SnZNZEItNjVHLWhNcGpBWHJxQjNYbmtpRTJ6LUszNFBMSnFtOFU0SGhEMnFWcXFhWkNxa0JlS1dJUUFQcXd5cnhwWFZQTUxPVGdsNzR5d25OZVFoYWdKNlhZM3doQVhad9IBrwFBVV95cUxQSjU4djBmLVYzMENoZzVBWVN2WHVXSTFibEp5LTN2a2s1dU5uZ2FwbEFDQW5zbzVQSWNuU25zT2t6eEJtQVp3X3IzaVNaZUNzU1NWZGQ0eTZRbWpDb08yQ3l4X29JR2lydElGbFEyVUJuM0JtUDQzS0haNER3QzJERFNjUll1VmJjUERfUGV1dGZNRGNaVk00Y3gxdzJJdS0wN3ZWNTBWZTBhamFmWXZv?oc=5", "why": "", "score": 8.0, "sim_up": 0.076, "sim_down": 0.1193, "relevance": 0.076, "lean": -0.0433, "matched": ["turkey", "cut", "hike", "inflation"], "rel_rank": 10, "selected": false}, {"date": "2026-12-09", "region": "US", "kind": "Macro", "source": "1011now.com", "via": "GDELT", "title": "Federal Reserve lifts key interest rate , signals more hikes to come", "url": "https://www.1011now.com/2026/12/09/federal-reserve-lifts-key-interest-rate-signals-more-hikes-come/", "why": "The Federal Reserve brushed off President Donald Trump’s complaints that interest rates are too high and hiked its benchmark rate.", "score": 7.0, "sim_up": 0.0705, "sim_down": 0.0592, "relevance": 0.0705, "lean": 0.0113, "matched": ["hike", "rate", "fed", "us hike"], "rel_rank": 11, "selected": false}, {"date": "2026-12-11", "region": "Turkey", "kind": "Macro", "source": "Exchange Rates UK", "via": "Google News", "title": "Turkish Lira Exchange Rates Today (TRY) | Live Currency Table", "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE14b2xfQlp5SEZXNmR0Nm82RF8yeGliUDM1bm1QWkt1cWdwa1FOMjhCZzhwMExac0JURzNWdHB4aUNlaEtGNEdUUHpkY3J6bkFFeU44MF9QaTlPUHdPR0hiZU5PYzZGd1VvcW5YcUhoeGdJaGwzMDg0Sw?oc=5", "why": "", "score": 6.5, "sim_up": 0.0686, "sim_down": 0.0662, "relevance": 0.0686, "lean": 0.0024, "matched": ["lira", "turkey", "rate", "turkey lira"], "rel_rank": 12, "selected": false}, {"date": "2026-12-11", "region": "Turkey", "kind": "Macro", "source": "Bugün Kıbrıs", "via": "Google News", "title": "Central Bank keeps interest rates unchanged, Fitch lowers Türkiye's growth forecast - Cyprus Today", "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONWlOUVNTU2tKTVdZUGMzbkRaelpQTW9LVFNfOFNYTVpPeUl0ZEJ3bmYxQ2VtVTZxUEtaM2E2ZzVsSVBxM2JhNEJlc0M0R2o3cTFfOVluU0hHd2NNT1BCVXotR2FVakY3d1V2UndudnN6UnlWZ09WOTk2WlBEdmt1Z3hWWGNvdENWdm5aZVZ4TllQdzFUaElYc2JDcmV6VkpmSHZVSw?oc=5", "why": "", "score": 7.0, "sim_up": 0.0618, "sim_down": 0.1424, "relevance": 0.0618, "lean": -0.0806, "matched": ["turkey", "cut", "centralbank", "rate"], "rel_rank": 13, "selected": false}, {"date": "2026-12-11", "region": "Turkey", "kind": "Macro", "source": "Türkiye Today", "via": "Google News", "title": "Fitch lowers Türkiye's growth outlook, warns of persistent inflation", "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUFl6SWowWWpkNEQyay1VQW9yNk92M3ZZWndWU2tESnJzeW9rSGFVU0prZ2lwaS1Kd3dqbUF0SmhubHVXdkJqRXNrelJyYUlSZG5HZkVEQzFhUjJHRnViQzJFUk9TUUVVOUNsZTZXM1BhdnlMM1pjRTJhOVlkcHh4Ukh3bS1nZk5sVU8zajhpNmQ3ODNxSk1Sa1F5Q3lacER1MDc0dGdLaUZVWXRxRVhCTGpn?oc=5", "why": "", "score": 6.5, "sim_up": 0.0592, "sim_down": 0.0776, "relevance": 0.0592, "lean": -0.0184, "matched": ["turkey", "cut", "inflation", "ratingagency"], "rel_rank": 14, "selected": false}, {"date": "2026-12-08", "region": "Turkey", "kind": "Macro", "source": "Bugün Kıbrıs", "via": "Google News", "title": "The election is over, and the 2027 budget, which projects a deficit of 32,5 billion lira, will be brought back to Parliament.", "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWnJOeEs4M0ZWVEpCZnc5d01waHJKYWNqME5tOTR1Q3NiUmdJOGtGWWJSTGZ3YXFIWnJBaGt1MVppY1paQmhPR2JucTNDMUFUay1nZXBSeVdFZ01wWFRhc2wxaDJaLU5sX0JKb3RaZkNLVGRDWGY1U21JWFlzWGhJamx5QkxONWhUOTltN0p2SVF6NmVSbVF0YlJsajRtXzFzczhrNW9Nclo?oc=5", "why": "", "score": 5.0, "sim_up": 0.0555, "sim_down": 0.0123, "relevance": 0.0555, "lean": 0.0432, "matched": ["deficit", "election", "lira"], "rel_rank": 15, "selected": false}, {"date": "2026-12-11", "region": "US", "kind": "Political", "source": "EL PAÍS English", "via": "Google News", "title": "Senate to vote on funding bill to avert US government shutdown hours before deadline", "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc0w0eWliNkdZNVEzMVlKSVhFSEZBTUZFbVlPOE43X0hJTV9vRVFSM18zdzdrTF9OaS1zNWVLdW5QaDBQeWhCTEhiMDhPQlR3VmxBdE5nOTh4YU9FdXhkdE1UVmQ1ZW1kWGFvUTdkSUNMUVVCRUwwTEduSHJvUDhvUTg5MEJRY3dUak9nZGRueXFMaWI5OXM1WDA0WHdrUkstTTVaNW5VNFZ3OWdrS3NQaGVHRDhCQ1hNNjZKaS1WcnlpM1VubkE4WU15Z9IB3wFBVV95cUxQaERfbDFXWWduaVdSd1lpbTBaeXFwWTJsUjlkSEJxQ1hvcmczZEEwLXRiTDloTkVtOUg5TlhsRGpwUmVhY1JteVVZZFdGT25PR0lGNjRqTDlLRnFKa3dnVmVMYjdZeWEtZGhxUWVoSzRDTjZaT0k3YnAwQ0cycmpkXzJDa3Jwd0N2NEYtS2s5N0ZrSlowNnFQdDdfNFJESFl5MExlUnVfTGJqcHZ2TW10ODlpMWlMUTQyYTNxWE41am9kdWU0X082VFVkcUM1UVNqUjBFOTFlbDU3dzA3NHVF?oc=5", "why": "", "score": 7.5, "sim_up": 0.0401, "sim_down": 0.0229, "relevance": 0.0401, "lean": 0.0172, "matched": ["election", "us", "bill"], "rel_rank": 16, "selected": false}, {"date": "2026-12-11", "region": "Turkey", "kind": "Macro", "source": "Turkish Minute", "via": "Google News", "title": "Markets expect Turkey’s year-end inflation to exceed government forecast", "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdG1qLU5Qa3JuTEFDNjJQejN1SVZYTHRLbEF5dE11Tl9hdVo4akRqX04ybUx2SzdhTEZjeDVKMHd1UjBCcXlWbVJ0TmsxTGhRNUdaWXY2cmtpdlVZOVU3NEdfUjE5aExLeFlOR3Izb1dXaFo3YXlnSU1wSno3OHdCT3U4YnhNODJ5cmxLWjYweWdldmNTU29LV1R3N0t4cnYyNEQ0SFo5UG5lYmRJbHhKeXk3d9IBuAFBVV95cUxNMEo0TmxMRlM3b1FsOUNoZHFodzBmUHVhc2E4a3U4cUNaNjNQQnA0SUZWd3hULXhqSks1LV9xdzl0WTQyeWtmNF9iZXcyYWR6ZnJEcHE3WkJ4Z3N5U3J2WG9Ea0tmdVJoR0ctSDhYR1JIYjBuUm5IdjIxOEZERnI0WGRJSWRkWDRWNjBIaWNBMzNlU0liWUZVbmJuVGxfZDJCUXRKZG8tTWdudjhNSjdoLWlZaXFGM2tX?oc=5", "why": "", "score": 5.5, "sim_up": 0.0266, "sim_down": 0.0399, "relevance": 0.0266, "lean": -0.0133, "matched": ["turkey", "inflation"], "rel_rank": 17, "selected": false}, {"date": "2026-12-11", "region": "US", "kind": "Political", "source": "NPR", "via": "Google News", "title": "Senate passes stopgap bill to extend government funding, averting a shutdown", "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMkluTnlQOU40MFpxMnNmODVVRFVRR3FhenFBRXNnU2FKOHlac1IwS2dfVElyNG8ydXVKV2FYSW9QekxlMTVYRlhpNXljQ2ItTkZWUjYwZ1o4ZDc2UklNOFpuU2dsY2JpWFFHYkhKUmV3M0QzQ0RkVmxnTkJkNnQ4QmhGOC1kek9JNng2SzdNOFhFMS1jMkJOUg?oc=5", "why": "", "score": 7.5, "sim_up": 0.0094, "sim_down": 0.0098, "relevance": 0.0094, "lean": -0.0004, "matched": ["bill"], "rel_rank": 18, "selected": false}, {"date": "2026-12-11", "region": "US", "kind": "Political", "source": "MarketWatch", "via": "Google News", "title": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year", "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaHk3WTBxTEx1OU9td0RVblVrTHVDYlhMajctdmNHYzgwZ1F1N0o3bHVwZEJabW52Q3JNd0IyZUhEN2RZc0puMUM5M2Z3YUd0bXU5M1RGdVF1ODVqNWdtN3k0T0tsRlFyeVBEZ3pITFp4Y196QXBTYUVEczBidW9rN3R5R1Nfc1phYXZReEJSVUxySkh1cmwtdE1PeVRKb0gtdGU4NHZ1THNqREx3QUYtX3FiaDhkSXBLbmZwalFDOXhNcjR1blFoQmdHNzZKUHF0cHhLSlN3ZHpwblJxU3Y5ZXlyS0huUGRBUFIw?oc=5", "why": "", "score": 7.5, "sim_up": 0.0, "sim_down": 0.0, "relevance": 0.0, "lean": 0.0, "matched": [], "rel_rank": 19, "selected": false}, {"date": "2026-12-11", "region": "Turkey", "kind": "Political", "source": "İletişim Başkanlığı", "via": "Google News", "title": "President Erdoğan receives Somalia’s Parliament Speaker Abdulkadir Mohamed Nur", "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRU5RS3N0N1o5MTEwT1k4OUFlMHIxbzM0dkJRSm9Mck9QeHpsWVZVT2Nsd3pJOVpIdTZNQ0tKTHRKUkpiSUZFdU5uR1NrT19PSWlFeExtaUdIMENlb2F3Mld1dXRrU1pUQzhUY3JjMnRGbGkydnJxRzJETnB3NEVEUGVuLVAwS1JnODdRRUM2dzZYS1BxUi1KZmNkWlhac3hfMFR4ZVhRd3M1ZUdsN04zVTh6VnZlaDJiVTZReVhiS0cwbEVjNWVZ?oc=5", "why": "", "score": 6.0, "sim_up": 0.0, "sim_down": 0.0, "relevance": 0.0, "lean": 0.0, "matched": [], "rel_rank": 20, "selected": false}], "relevance": {"direction": "up", "label": "Up day: USD/TRY rises, lira weakens", "top": 5, "method": "tokenizer + TF-IDF cosine", "prompt": "The Turkish lira weakens sharply against a stronger US dollar. In the United States, strong jobs data, hot inflation and a hawkish Federal Reserve raise expectations of an interest rate hike, pushing Treasury yields and the dollar higher and tightening global financial conditions. Oil and energy prices surge on Middle East conflict and supply disruption in the Strait of Hormuz, widening Turkey's energy import bill and current account deficit. In Turkey, political turmoil, arrests of opposition figures, court rulings against the opposition, calls for early elections, scandals and investor losses hit confidence. The Turkish central bank cuts rates or signals easing, sells foreign currency reserves to defend the lira, and foreign investors pull money out of Turkish bonds and stocks. Inflation rises, a rating agency downgrades Turkey, sanctions or diplomatic tensions with the United States escalate.", "event": "2026-12-11"}}};
+const $ = (id) => document.getElementById(id);
+const css = (v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const fmtD = (s) => { const d = new Date(s + "T12:00:00Z"); return d.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" }); };
+const fmtLong = (s) => { const d = new Date(s + "T12:00:00Z"); return d.toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }); };
+const pc = (x, d = 3) => (x >= 0 ? "+" : "−") + Math.abs(x).toFixed(d) + "%";
+const ord = (n) => { const r = Math.round(n); const s = ["th","st","nd","rd"], v = r % 100; return r + (s[(v - 20) % 10] || s[v] || s[0]); };
+const pLo = P.pct, pHi = 100 - P.pct;
+
+// ---------------- text
+$("eyebrow").textContent = `Week of ${fmtD(P.week_start)} – ${fmtD(P.week_end)} ${P.week_end.slice(0,4)} · generated ${P.generated}`;
+$("lede").textContent = `Each of the last ${P.rows.length} trading days' USD/TRY returns is ranked against the ${P.n_hist} daily returns before it. Days below the ${ord(pLo)} or above the ${ord(pHi)} percentile count as tail days. For those days, the US Treasury zero curve is compared with the previous US trading day.`;
+
+const ext = P.rows.reduce((a, b) => Math.abs(b.rank - 50) > Math.abs(a.rank - 50) ? b : a);
+if (P.flagged.length) {
+  const list = P.rows.filter(r => r.flag).map(r => `${fmtD(r.date)} (${pc(r.ret)})`).join(", ");
+  $("verdict").innerHTML = `<b>${P.flagged.length} of ${P.rows.length} days</b> fell outside last year's ${ord(pLo)}–${ord(pHi)} percentile band: ${list}.`;
+} else {
+  $("verdict").innerHTML = `<b>No day last week fell outside last year's ${ord(pLo)}–${ord(pHi)} percentile band.</b> The closest was ${fmtLong(ext.date)} at ${pc(ext.ret)}, the ${ord(ext.rank)} percentile, against a ${ord(pHi)} percentile of ${pc(P.hi)}.`;
+}
+const stats = [
+  ["Week's total move", pc(P.week_cum, 2), `USD/TRY ${P.rows[0].px.toFixed(3)} → ${P.rows[P.rows.length-1].px.toFixed(3)}`],
+  [`${ord(pLo)} percentile`, pc(P.lo), "last-year daily return"],
+  [`${ord(pHi)} percentile`, pc(P.hi), "last-year daily return"],
+  ["Last-year daily mean", pc(P.hist_mean), `σ ${P.hist_sd.toFixed(3)}%`],
+  ["Tail days", `${P.flagged.length} / ${P.rows.length}`, P.flagged.length ? "see table below" : "none flagged"],
+];
+$("stats").innerHTML = stats.map(([k, v, s]) => `<div class="stat"><span class="k">${k}</span><span class="v">${v}</span><span class="s">${s}</span></div>`).join("");
+$("weekSub").textContent = `Daily log returns of USD/TRY. The shaded band runs from the ${ord(pLo)} to the ${ord(pHi)} percentile of ${P.hist_start} – ${P.hist_end}. Positive means the lira weakened.`;
+$("histSub").textContent = `Distribution of the ${P.n_hist} daily returns from ${P.hist_start} to ${P.hist_end}, with last week's days marked above it. The cluster near +0.2% is mostly Fridays: the ECB fixing on a Friday carries the weekend's interest-rate differential, so Fridays sit high in the pooled distribution.`;
+
+// tables
+const pill = (f) => f ? `<span class="pill hot">${f === "high" ? "Above " + ord(pHi) : "Below " + ord(pLo)}</span>` : `<span class="pill">Inside band</span>`;
+$("weekTable").innerHTML = `<thead><tr><th>Date</th><th>USD/TRY</th><th>Return</th><th>Percentile, all days</th><th>Percentile, same weekday</th><th>Status</th></tr></thead><tbody>` +
+  P.rows.map(r => `<tr><td>${fmtD(r.date)} ${r.date.slice(0,4)}</td><td class="num">${r.px.toFixed(3)}</td><td class="num">${pc(r.ret)}</td><td class="num">${r.rank.toFixed(1)}</td><td class="num">${r.rank_wd.toFixed(1)} <span style="color:var(--ink-3)">(n=${r.n_wd})</span></td><td>${pill(r.flag)}</td></tr>`).join("") + `</tbody>`;
+
+const exRows = P.flagged.length ? P.rows.filter(r => r.flag) : (P.fallback ? [ext] : []);
+if (!P.flagged.length) {
+  $("excessNote").innerHTML = `<div class="note">No tail days last week. The table and curves below use the week's most extreme day, ${fmtLong(ext.date)}, so the rates comparison is still there. It is a near-miss, not a tail day.</div>`;
+}
+$("excessTable").innerHTML = exRows.length ? `<thead><tr><th>Date</th><th>Return</th><th>Threshold</th><th>Distance to threshold</th><th>Percentile</th><th>Status</th><th>Zero curves compared</th></tr></thead><tbody>` +
+  exRows.map(r => {
+    const thr = r.ret >= 0 ? P.hi : P.lo;
+    const c = P.curves.find(c => c.event === r.date);
+    return `<tr><td>${fmtD(r.date)} ${r.date.slice(0,4)}</td><td class="num">${pc(r.ret)}</td><td class="num">${pc(thr)}</td><td class="num">${((r.ret - thr) * 100).toFixed(1)} bp</td><td class="num">${r.rank.toFixed(1)}</td><td>${r.flag ? pill(r.flag) : '<span class="pill">Closest to band</span>'}</td><td class="mono">${c ? c.prev + " → " + c.day : "–"}</td></tr>`;
+  }).join("") + `</tbody>` : `<tbody><tr><td>No tail days in the week.</td></tr></tbody>`;
+
+
+// Turkish lira section (data from try_zero_curve.py folders)
+function trySection(c, i) {
+  const t = c.try, sgn = (v, d = 1) => (v > 0 ? "+" : "") + v.toFixed(d);
+  const head = t.tenors.map((tn, k) => `<th>${tn}${t.extrapolated[k] ? "*" : ""}</th>`).join("");
+  const col = (v) => `color:${v > 0 ? "var(--up)" : v < 0 ? "var(--down)" : "inherit"}`;
+  const big = t.chg_bp.reduce((m, v, k) => Math.abs(v) > Math.abs(m.v) ? { v, k } : m, { v: 0, k: 0 });
+  const k2 = t.tenors.indexOf("2Y"), k10 = t.tenors.indexOf("10Y");
+  return `
+  <section style="margin-top:40px">
+    <h2>Turkish lira zero curve: ${fmtD(t.prev)} vs ${fmtD(t.day)}</h2>
+    ${t.synthetic ? `<div class="note"><b>Synthetic test data.</b> At least one of these lira curves (${t.folders.join(", ")}) was generated for testing the workflow, not from market prices.</div>` : ""}
+    <p class="sub">Government zero rates fitted to Turkish Treasury bond prices (try_zero_curve.py, folders ${t.folders.join(" and ")}), ${t.comp_label || P.comp}${t.comp_label && t.comp_label !== P.comp ? `; for the TRY − USD spread the US curve is converted to the same compounding` : ""}.
+      The largest move was ${sgn(big.v)} bp at ${t.tenors[big.k]}${k2 >= 0 && k10 >= 0 ? `; 2Y ${sgn(t.chg_bp[k2])} bp, 10Y ${sgn(t.chg_bp[k10])} bp` : ""}.
+      ${t.extrapolated.some(Boolean) ? "Tenors marked * lie outside the maturities of the bonds and are extrapolated." : ""}</p>
+    <div class="legend">
+      <span><i class="sw dash" style="border-top-color:var(--s-prev)"></i>${fmtD(t.prev)} (previous day)</span>
+      <span><i class="sw line" style="background:var(--try)"></i>${fmtD(t.day)} (event day)</span>
+      <span><i class="sw" style="background:var(--up)"></i>Rate up</span>
+      <span><i class="sw" style="background:var(--down)"></i>Rate down</span>
+    </div>
+    <div class="grid2">
+      <div class="chart"><canvas id="tcurve${i}" aria-label="Turkish lira zero curves"></canvas></div>
+      <div class="chart"><canvas id="tchg${i}" aria-label="Daily change in lira zero rates, basis points"></canvas></div>
+    </div>
+    <div class="tbl"><table>
+      <thead><tr><th>Tenor</th>${head}</tr></thead>
+      <tbody>
+        <tr><td>${fmtD(t.prev)}</td>${t.prev_vals.map(v => `<td class="num">${v.toFixed(3)}</td>`).join("")}</tr>
+        <tr><td>${fmtD(t.day)}</td>${t.day_vals.map(v => `<td class="num">${v.toFixed(3)}</td>`).join("")}</tr>
+        <tr><td>Δ (bp)</td>${t.chg_bp.map(v => `<td class="num" style="${col(v)}">${sgn(v)}</td>`).join("")}</tr>
+        <tr><td>TRY − USD, ${fmtD(t.day)} (pts)</td>${t.spread_pts.map(v => `<td class="num">${v.toFixed(2)}</td>`).join("")}</tr>
+      </tbody></table></div>
+  </section>`;
+}
+
+// curve sections
+$("curves").innerHTML = P.curves.map((c, i) => `
+  <section style="margin-top:${i ? 40 : 0}px">
+    <h2>US Treasury zero curve: ${fmtD(c.prev)} vs ${fmtD(c.day)}</h2>
+    <p class="sub">Zero rates from the ${P.curve_label || "U.S. Treasury par curve, bootstrapped"}, ${P.comp}. ${c.shifted ? `USD/TRY event day ${c.event} was not a US trading day, so ${c.day} is used. ` : ""}The lower panel shows the change from the previous US trading day at each standard tenor.</p>
+    <div class="legend">
+      <span><i class="sw line" style="background:var(--s-prev)"></i>${fmtD(c.prev)} (previous day)</span>
+      <span><i class="sw line" style="background:var(--s-main)"></i>${fmtD(c.day)} (event day)</span>
+      <span><i class="sw" style="background:var(--up)"></i>Rate up</span>
+      <span><i class="sw" style="background:var(--down)"></i>Rate down</span>
+    </div>
+    <div class="grid2">
+      <div class="chart"><canvas id="curve${i}" aria-label="Zero curves"></canvas></div>
+      <div class="chart"><canvas id="chg${i}" aria-label="Daily change in zero rates, basis points"></canvas></div>
+    </div>
+    <div class="tbl"><table>
+      <thead><tr><th>Tenor</th>${c.tenors.map(t => `<th>${t}</th>`).join("")}</tr></thead>
+      <tbody>
+        <tr><td>${fmtD(c.prev)}</td>${c.std_prev.map(v => `<td class="num">${v.toFixed(3)}</td>`).join("")}</tr>
+        <tr><td>${fmtD(c.day)}</td>${c.std_day.map(v => `<td class="num">${v.toFixed(3)}</td>`).join("")}</tr>
+        <tr><td>Δ (bp)</td>${c.chg_bp.map(v => `<td class="num" style="color:${v > 0 ? "var(--up)" : v < 0 ? "var(--down)" : "inherit"}">${(v > 0 ? "+" : "") + v.toFixed(1)}</td>`).join("")}</tr>
+      </tbody></table></div>
+  </section>${c.try ? trySection(c, i) : ""}`).join("");
+
+
+if (P.news && P.news.items && P.news.items.length) {
+  const N = P.news, R = N.relevance; $("newsSec").hidden = false;
+  const esc = (x) => String(x).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const [w0, w1] = N.window.split(" to ");
+  const maxRel = Math.max(...N.items.map(n => n.relevance || 0), 1e-9);
+  const li = (n) => `<li><span class="d">${fmtD(n.date)}</span><div class="body">
+      <a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.title)}</a>
+      ${n.why ? `<span class="why">${esc(n.why)}</span>` : ""}
+      <span class="meta"><span class="tag ${n.region === "US" ? "us" : "tr"}">${esc(n.region)}</span>${n.kind ? `<span class="tag">${esc(n.kind)}</span>` : ""}${esc(n.source)}
+        ${R ? `<span class="rel" title="Similarity to the up-day prompt ${n.sim_up.toFixed(3)}, down-day prompt ${n.sim_down.toFixed(3)}"><span class="rk">#${n.rel_rank}</span><span class="bar"><i style="width:${Math.max(4, 100 * (n.relevance || 0) / maxRel).toFixed(0)}%"></i></span>${(n.relevance || 0).toFixed(3)}</span>` : ""}</span>
+      ${R && n.matched && n.matched.length ? `<span class="terms">Matched: ${n.matched.map(esc).join(", ")}</span>` : ""}
+    </div></li>`;
+  if (R) {
+    const top = N.items.filter(n => n.selected), rest = N.items.filter(n => !n.selected);
+    $("newsSub").innerHTML = `The ${top.length} headlines from ${fmtD(w0)} to ${fmtD(w1)} that best match the <b>${esc(R.label)}</b> prompt, ranked by similarity (${esc(R.method)}). ${rest.length ? `${rest.length} other collected headlines are listed underneath.` : ""} ${esc(N.summary || "")}`;
+    $("newsSub").insertAdjacentHTML("afterend", `<details class="more"><summary>Show the ${R.direction}-day prompt the headlines were compared with</summary><p class="promptq">${esc(R.prompt)}</p></details>`);
+    $("newsList").innerHTML = top.map(li).join("");
+    if (rest.length) {
+      $("newsMoreBox").hidden = false;
+      $("newsMoreSum").textContent = `Show the other ${rest.length} collected headlines`;
+      $("newsMore").innerHTML = rest.map(li).join("");
+    }
+  } else {
+    $("newsSub").textContent = `Top ${N.items.length} US and Turkey macro and political stories from ${fmtD(w0)} to ${fmtD(w1)}, newest first. ${N.summary || ""}`;
+    const items = [...N.items].sort((a, b) => b.date.localeCompare(a.date) || (a.region === "US" ? -1 : 1));
+    $("newsList").innerHTML = items.map(li).join("");
+  }
+  const nY = N.items.filter(n => n.via === "Yahoo").length;
+  $("newsSrc").textContent = N.source_note || `${nY} of ${N.items.length} stories were found on Yahoo Finance and News; the rest came from general web search, because Google News does not allow automated access. One-line notes are summaries, not quotes.`;
+}
+
+$("method").innerHTML = [
+  `<p><b>FX data.</b> USD/TRY from ${P.fx_label || "ECB euro reference rates (≈14:15 CET) via the Frankfurter API"}. Returns are daily log returns in percent. "Last week" is the last ${P.rows.length} published fixings; "last year" is the ${P.n_hist} returns before them. The percentile rank is the share of last-year returns at or below the day's return.</p>`,
+  (P.curve_label || "").startsWith("Federal") ? `<p><b>Rates data.</b> Federal Reserve Gürkaynak–Sack–Wright curve: daily Nelson–Siegel–Svensson parameters evaluated as continuously compounded zero rates. Published with a lag of several days; less reliable below about 1Y.</p>` : `<p><b>Rates data.</b> U.S. Treasury Daily Par Yield Curve (CMT, end of day New York). Bills up to 6M are treated as zero-coupon; the par curve is interpolated (PCHIP) onto a semi-annual grid and discount factors are bootstrapped out to 30Y.</p>`,
+  ...(P.curves.some(c => c.try) ? [`<p><b>Turkish lira curve.</b> Zero rates from try_zero_curve.py: a Nelson–Siegel curve fitted to the day's Turkish Treasury bond prices (fixed-coupon bonds and discounted bills; 182-day coupon periods). The report reads the event day's folder and the previous day's, shows the lira rates ${(P.curves.find(c => c.try) || {}).try?.comp_label || "annually compounded"}, and computes the TRY − USD spread on the event day after converting the US curve to the same compounding.</p>`] : []),
+  `<p><b>Timing.</b> The ECB fixing is taken before the US session opens, so a US curve move on the same date can follow the FX move rather than drive it. USD/TRY has a strong managed upward drift, so the band sits mostly above zero; the same-weekday column ranks each day only against the same weekday of last year.</p>`,
+].join("");
+
+// ---------------- charts
+const charts = [];
+function base() {
+  Chart.defaults.font.family = getComputedStyle(document.body).fontFamily;
+  Chart.defaults.font.size = 12;
+  Chart.defaults.color = css("--ink-2");
+  Chart.defaults.borderColor = css("--grid");
+}
+const tip = () => ({ backgroundColor: css("--panel"), titleColor: css("--ink"), bodyColor: css("--ink-2"), borderColor: css("--rule"), borderWidth: 1, padding: 10, displayColors: false });
+
+// draws dashed vertical lines and labels (histogram percentiles)
+const vlines = {
+  id: "vlines",
+  afterDatasetsDraw(ch, _a, o) {
+    if (!o || !o.lines) return;
+    const { ctx, chartArea: ca, scales: { x } } = ch;
+    ctx.save();
+    o.lines.forEach(l => {
+      const px = x.getPixelForValue(l.v);
+      ctx.strokeStyle = css("--ink-3"); ctx.setLineDash([4, 4]); ctx.lineWidth = 1.5;
+      ctx.beginPath(); ctx.moveTo(px, ca.top); ctx.lineTo(px, ca.bottom); ctx.stroke();
+      ctx.setLineDash([]); ctx.fillStyle = css("--ink-2"); ctx.font = `11px ${Chart.defaults.font.family}`;
+      ctx.textAlign = l.align || "left"; ctx.fillText(l.t, px + (l.align === "right" ? -5 : 5), ca.top + 12);
+    });
+    ctx.restore();
+  }
+};
+// value labels above/below bars
+const barLabels = {
+  id: "barLabels",
+  afterDatasetsDraw(ch, _a, o) {
+    if (!o || !o.on) return;
+    const { ctx } = ch; const meta = ch.getDatasetMeta(o.ds ?? 0); const data = ch.data.datasets[o.ds ?? 0].data;
+    ctx.save(); ctx.fillStyle = css("--ink"); ctx.font = `500 ${ch.width < 420 ? 9 : 11}px ${getComputedStyle(document.body).fontFamily}`; ctx.textAlign = "center";
+    meta.data.forEach((b, i) => { const v = data[i]; if (v == null) return; ctx.fillText(o.fmt(v), b.x, v >= 0 ? b.y - 6 : b.y + 14); });
+    ctx.restore();
+  }
+};
+
+function draw() {
+  charts.splice(0).forEach(c => c.destroy());
+  base();
+  const up = css("--up"), main = css("--s-main"), band = css("--band"), ink3 = css("--ink-3");
+
+  // 1) week bars with band
+  const labels = P.rows.map(r => { const [wd, ...rest] = fmtD(r.date).replace(',', '').split(' '); return [wd, rest.join(' ')]; });
+  const vals = P.rows.map(r => r.ret);
+  const ymax = Math.max(P.hi, ...vals) * 1.25, ymin = Math.min(P.lo, ...vals, 0) - 0.03;
+  charts.push(new Chart($("weekChart"), {
+    data: { labels, datasets: [
+      { type: "bar", label: "Return", data: vals, backgroundColor: P.rows.map(r => r.flag ? up : main), borderRadius: 4, borderSkipped: "start", maxBarThickness: 46, order: 1 },
+      { type: "line", label: "p" + pLo, data: labels.map(() => P.lo), borderColor: ink3, borderDash: [4, 4], borderWidth: 1.5, pointRadius: 0, order: 2 },
+      { type: "line", label: "p" + pHi, data: labels.map(() => P.hi), borderColor: ink3, borderDash: [4, 4], borderWidth: 1.5, pointRadius: 0, fill: "-1", backgroundColor: band, order: 2 },
+    ]},
+    options: { maintainAspectRatio: false, layout: { padding: { top: 8 } },
+      scales: { y: { min: ymin, max: ymax, ticks: { callback: v => v.toFixed(2) + "%" }, grid: { color: css("--grid") } }, x: { grid: { display: false }, ticks: { maxRotation: 0 } } },
+      plugins: { legend: { display: false }, tooltip: { ...tip(), filter: i => i.datasetIndex === 0, callbacks: {
+        title: (it) => P.rows[it[0].dataIndex].date + " · " + P.rows[it[0].dataIndex].dow,
+        label: (it) => { const r = P.rows[it.dataIndex]; return [`Return ${pc(r.ret)}`, `${ord(r.rank)} percentile of last year`, `USD/TRY ${r.px.toFixed(3)}`]; } } },
+        barLabels: { on: true, fmt: v => pc(v, 3) } } },
+    plugins: [barLabels, { id: "bandLbl", afterDatasetsDraw(ch) {
+      const { ctx, chartArea: ca, scales: { y } } = ch; ctx.save(); ctx.fillStyle = css("--ink-2"); ctx.font = `11px ${Chart.defaults.font.family}`; ctx.textAlign = "left";
+      ctx.fillText(`${ord(pHi)} pct ${pc(P.hi)}`, ca.left + 4, y.getPixelForValue(P.hi) - 5);
+      ctx.fillText(`${ord(pLo)} pct ${pc(P.lo)}`, ca.left + 4, y.getPixelForValue(P.lo) + 13); ctx.restore(); } }]
+  }));
+
+  // 2) histogram + week markers
+  const maxC = Math.max(...P.hist_bins.map(b => b[1]));
+  const wkPts = P.rows.map(r => ({ x: r.ret, y: maxC * 1.12, r }));
+  const xs = P.hist_bins.map(b => b[0]);
+  charts.push(new Chart($("histChart"), {
+    data: { datasets: [
+      { type: "bar", data: P.hist_bins.map(b => ({ x: b[0], y: b[1] })), backgroundColor: css("--s-hist"), barPercentage: 1, categoryPercentage: 1, borderRadius: 2, grouped: false },
+      { type: "scatter", data: wkPts, backgroundColor: wkPts.map(p => p.r.flag ? up : main), borderColor: css("--panel"), borderWidth: 2, pointRadius: 6, pointHoverRadius: 8 },
+    ]},
+    options: { maintainAspectRatio: false, layout: { padding: { top: 6 } },
+      scales: { x: { type: "linear", min: Math.min(xs[0], ...P.rows.map(r => r.ret)) - P.bin_w, max: Math.max(xs[xs.length-1], ...P.rows.map(r => r.ret)) + P.bin_w, ticks: { callback: v => v.toFixed(2) + "%" }, grid: { display: false } },
+                y: { max: Math.ceil(maxC * 1.25), title: { display: true, text: "days", color: css("--ink-3") }, grid: { color: css("--grid") } } },
+      plugins: { legend: { display: false }, vlines: { lines: [{ v: P.lo, t: ord(pLo), align: "right" }, { v: P.hi, t: ord(pHi) }] },
+        tooltip: { ...tip(), callbacks: {
+          title: (it) => it[0].datasetIndex === 1 ? wkPts[it[0].dataIndex].r.date : `${pc(it[0].raw.x - P.bin_w/2)} to ${pc(it[0].raw.x + P.bin_w/2)}`,
+          label: (it) => it.datasetIndex === 1 ? [`Return ${pc(wkPts[it.dataIndex].r.ret)}`, `${ord(wkPts[it.dataIndex].r.rank)} percentile`] : `${it.raw.y} days` } } } },
+    plugins: [vlines]
+  }));
+
+  // 3) curves
+  P.curves.forEach((c, i) => {
+    const std = new Set(c.std_t.map(t => +t.toFixed(4)));
+    const ptR = (ctx) => std.has(+ctx.raw.x.toFixed(4)) ? 3.5 : 0;
+    charts.push(new Chart($("curve" + i), {
+      type: "line",
+      data: { datasets: [
+        { label: c.prev, data: c.curve_prev.map(([x, y]) => ({ x, y })), borderColor: css("--s-prev"), backgroundColor: css("--s-prev"), borderWidth: 2, pointRadius: ptR, tension: 0 },
+        { label: c.day, data: c.curve_day.map(([x, y]) => ({ x, y })), borderColor: main, backgroundColor: main, borderWidth: 2, pointRadius: ptR, tension: 0 },
+      ]},
+      options: { maintainAspectRatio: false, interaction: { mode: "nearest", axis: "x", intersect: false },
+        scales: { x: { type: "logarithmic", min: 1/12, max: 30, afterBuildTicks: (ax) => { ax.ticks = c.std_t.map(v => ({ value: v })); },
+                       ticks: { callback: (v) => { const k = c.std_t.findIndex(t => Math.abs(t - v) < 1e-6); if (k < 0) return ""; const narrow = $("curve" + i).parentNode.clientWidth < 480; return (!narrow || ["1M","6M","1Y","2Y","5Y","10Y","30Y"].includes(c.tenors[k])) ? c.tenors[k] : ""; }, autoSkip: false, maxRotation: 0 }, grid: { color: css("--grid") } },
+                  y: { ticks: { callback: v => v.toFixed(2) + "%" }, grid: { color: css("--grid") } } },
+        plugins: { legend: { display: false }, tooltip: { ...tip(), displayColors: true, callbacks: {
+          title: (it) => { const t = it[0].raw.x; return t < 1 ? `${Math.round(t * 12)}M` : `${+t.toFixed(2)}Y`; },
+          label: (it) => `${it.dataset.label}: ${it.raw.y.toFixed(3)}%` } } } }
+    }));
+    charts.push(new Chart($("chg" + i), {
+      type: "bar",
+      data: { labels: c.tenors, datasets: [{ data: c.chg_bp, backgroundColor: c.chg_bp.map(v => v >= 0 ? up : css("--down")), borderRadius: 4, borderSkipped: "start", maxBarThickness: 22 }] },
+      options: { indexAxis: "x", maintainAspectRatio: false, layout: { padding: { top: 16, bottom: 4 } },
+        scales: { y: { ticks: { callback: v => v + " bp" }, grid: { color: css("--grid") }, grace: "15%" }, x: { grid: { display: false }, ticks: { autoSkip: false, maxRotation: 0, font: { size: 10 } } } },
+        plugins: { legend: { display: false }, title: { display: true, text: "Daily change (bp)", align: "start", color: css("--ink-2"), font: { weight: 500 } },
+          tooltip: { ...tip(), callbacks: { label: (it) => `${(it.raw > 0 ? "+" : "") + it.raw.toFixed(1)} bp` } },
+          barLabels: { on: true, fmt: v => (v > 0 ? "+" : "") + v.toFixed(1) } } },
+      plugins: [barLabels]
+    }));
+    if (!c.try) return;
+    const t = c.try, tc = css("--try");
+    const lbl = t.tenors.map((tn, k) => tn + (t.extrapolated[k] ? "*" : ""));
+    charts.push(new Chart($("tcurve" + i), {
+      type: "line",
+      data: { labels: lbl, datasets: [
+        { label: t.day, data: t.day_vals, borderColor: tc, backgroundColor: tc, borderWidth: 2.5, pointRadius: 3.5, tension: 0.25, order: 0 },
+        { label: t.prev, data: t.prev_vals, borderColor: css("--s-prev"), backgroundColor: css("--s-prev"), borderWidth: 2, borderDash: [5, 4], pointRadius: 2.5, tension: 0.25, order: 1 },
+      ]},
+      options: { maintainAspectRatio: false, interaction: { mode: "index", intersect: false },
+        scales: { x: { grid: { color: css("--grid") }, ticks: { autoSkip: false, maxRotation: 0, font: { size: 11 } } },
+                  y: { ticks: { callback: v => v.toFixed(1) + "%" }, grid: { color: css("--grid") } } },
+        plugins: { legend: { display: false }, tooltip: { ...tip(), displayColors: true, callbacks: {
+          label: (it) => `${it.dataset.label}: ${it.raw.toFixed(3)}%`,
+          afterBody: (it) => `TRY − USD on ${t.day}: ${t.spread_pts[it[0].dataIndex].toFixed(2)} pts` } } } }
+    }));
+    charts.push(new Chart($("tchg" + i), {
+      type: "bar",
+      data: { labels: lbl, datasets: [{ data: t.chg_bp, backgroundColor: t.chg_bp.map(v => v >= 0 ? up : css("--down")), borderRadius: 4, borderSkipped: "start", maxBarThickness: 22 }] },
+      options: { maintainAspectRatio: false, layout: { padding: { top: 16, bottom: 4 } },
+        scales: { y: { ticks: { callback: v => v + " bp" }, grid: { color: css("--grid") }, grace: "15%" }, x: { grid: { display: false }, ticks: { autoSkip: false, maxRotation: 0, font: { size: 10 } } } },
+        plugins: { legend: { display: false }, title: { display: true, text: "Daily change (bp)", align: "start", color: css("--ink-2"), font: { weight: 500 } },
+          tooltip: { ...tip(), callbacks: { label: (it) => `${(it.raw > 0 ? "+" : "") + it.raw.toFixed(1)} bp` } },
+          barLabels: { on: true, fmt: v => (v > 0 ? "+" : "") + v.toFixed(1) } } },
+      plugins: [barLabels]
+    }));
+  });
+}
+
+function start() { if (window.Chart) draw(); }
+start();
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change", start);
+let rz; addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(start, 200); });
+new MutationObserver(start).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+</script>
+
+<section class="dl" aria-labelledby="dl-h"><h2 id="dl-h">Charts and data</h2><div class=thumbs><a href="returns_histogram.png" aria-label="Chart: distribution of last year&#x27;s daily returns"><img src="returns_histogram.png" alt="Chart: distribution of last year&#x27;s daily returns"></a><a href="try_zero_curve_2026-12-11.png" aria-label="try_zero_curve_2026-12-11.png"><img src="try_zero_curve_2026-12-11.png" alt="try_zero_curve_2026-12-11.png"></a><a href="week_returns.png" aria-label="Chart: last week&#x27;s returns vs last year&#x27;s band"><img src="week_returns.png" alt="Chart: last week&#x27;s returns vs last year&#x27;s band"></a><a href="zero_curve_2026-12-11.png" aria-label="Chart: US zero curve on 2026-12-11 vs previous day"><img src="zero_curve_2026-12-11.png" alt="Chart: US zero curve on 2026-12-11 vs previous day"></a></div><ul><li><a href="returns_histogram.png" download>returns_histogram.png</a><span>Chart: distribution of last year&#x27;s daily returns · 31.3 KB</span></li><li><a href="try_zero_curve_2026-12-11.png" download>try_zero_curve_2026-12-11.png</a><span> · 91.9 KB</span></li><li><a href="week_returns.png" download>week_returns.png</a><span>Chart: last week&#x27;s returns vs last year&#x27;s band · 44.2 KB</span></li><li><a href="zero_curve_2026-12-11.png" download>zero_curve_2026-12-11.png</a><span>Chart: US zero curve on 2026-12-11 vs previous day · 73.3 KB</span></li><li><a href="last_week.csv" download>last_week.csv</a><span>Last week: returns, percentile ranks, tail flags · 424 B</span></li><li><a href="news.json" download>news.json</a><span>Headlines with links, as shown in the report · 17.6 KB</span></li><li><a href="try_zero_curve_2026-12-11.csv" download>try_zero_curve_2026-12-11.csv</a><span> · 457 B</span></li><li><a href="usdtry.csv" download>usdtry.csv</a><span>USD/TRY rates and daily log returns · 11.3 KB</span></li><li><a href="zero_curve_2026-12-11.csv" download>zero_curve_2026-12-11.csv</a><span>Data: US zero curve on 2026-12-11 vs previous day · 355 B</span></li></ul></section>
+</body></html>
