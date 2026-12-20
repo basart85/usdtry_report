@@ -1,7 +1,57 @@
 {
  "title": "Currency & Yield Reports",
- "built": "2026-12-13 22:30",
+ "built": "2026-12-20 12:39",
  "reports": [
+  {
+   "slug": "2026-12-18",
+   "week_start": "2026-12-14",
+   "week_end": "2026-12-18",
+   "year": "2026",
+   "n_days": 5,
+   "n_tail": 0,
+   "tail_dates": [],
+   "ext_date": "2026-12-18",
+   "ext_ret": 0.21416619688658933,
+   "ext_rank": 87.3015873015873,
+   "ext_flag": "",
+   "week_cum": 0.4092615628239482,
+   "px_start": 51.231,
+   "px_end": 51.417,
+   "lo": -0.028733788616488454,
+   "hi": 0.2363701098872495,
+   "pct": 5,
+   "fallback": true,
+   "curve_day": "2026-12-18",
+   "curve_prev": "2026-12-17",
+   "chg_2y": -0.02,
+   "chg_10y": -1.1,
+   "chg_30y": -1.95,
+   "n_news": 20,
+   "headlines": [
+    {
+     "title": "Dollar, euro exchange rates against Turkish lira today",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSG5tRFExX1BIOUJWUUNRTVEwYng4ekxGaDMxaTQwcko3ckRZOVJNTEpPc1Y0QzRUanhYaDkzb1FuU1NRcUY5a1llc2FXbVpzQWhaUDdvZlI5c0d1TnZTQ1F3SnV6ZnVkSVRybDVhLUhUM1NHV2RnS2F6SE9heVZoT0gzLUJGREdnckRrTjVXZ1Y5UUts?oc=5",
+     "region": "Turkey",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Turkey's Central Bank Cuts Rediscount Rate to 36.75%, Advance Rate to 37.75%",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pcEdkMndRRFBydVdYajVHdUxPNE1lb3cydWt6OXdKQXRMOS1iMndidGtrWGFSSE1HSUVIaHpRdldmMXJPWS13a2hVc2NSVU5FWUIxR1JFaGhEaDAwOUR3djJtbF9sWlBpUG0xYUVwZUxMZFhhQnc?oc=5",
+     "region": "Turkey",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the Fed in 2027",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORFlMUGR2OVk2MlFvOFI1SGxzTTRELWJ6UlZNSnlnOWl3VFVwZ0VuZVp6cmlnNWUteVJhX2YxaHJVNGdFeXRsYURGdF9vUjNFemdONWRmSVFYa2xlUFk1RU5uUDlodEZlZDJBSmNpaHhmNElxNkl6cGVWSDd4dDdTZVM1eEFXbUxDb1dHa1F1bXJMQ05D?oc=5",
+     "region": "US",
+     "date": "2026-12-18"
+    }
+   ],
+   "direction": "up",
+   "verdict": "No tail days. The largest move was Fri 18 Dec at +0.214%, the 87th percentile, against a 95th percentile of +0.236%.",
+   "generated": "2026-12-20 12:39",
+   "url": "reports/2026-12-18/index.html"
+  },
   {
    "slug": "2026-12-11",
    "week_start": "2026-12-07",
