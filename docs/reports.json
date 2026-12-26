@@ -1,7 +1,59 @@
 {
  "title": "Currency & Yield Reports",
- "built": "2026-12-20 12:39",
+ "built": "2026-12-26 12:33",
  "reports": [
+  {
+   "slug": "2026-12-24",
+   "week_start": "2026-12-18",
+   "week_end": "2026-12-24",
+   "year": "2026",
+   "n_days": 5,
+   "n_tail": 1,
+   "tail_dates": [
+    "2026-12-24"
+   ],
+   "ext_date": "2026-12-24",
+   "ext_ret": 0.27360860015801514,
+   "ext_rank": 98.01587301587301,
+   "ext_flag": "high",
+   "week_cum": 0.5771993753211024,
+   "px_start": 51.417,
+   "px_end": 51.604,
+   "lo": -0.028733788616488454,
+   "hi": 0.2363701098872495,
+   "pct": 5,
+   "fallback": false,
+   "curve_day": "2026-12-24",
+   "curve_prev": "2026-12-23",
+   "chg_2y": -1.04,
+   "chg_10y": 1.27,
+   "chg_30y": 1.03,
+   "n_news": 20,
+   "headlines": [
+    {
+     "title": "Turkish Central Bank cuts policy rate full point amid virus fears",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUGozRGRKWGJsLVF1UG9ENWNCVnl2M25VVUg3cS1hemVWY2RxaWVJMGRpVDJ2MFhDSjJrajRZYW4zek1tRV85VjhBemkxbm56VlI0WjFvZFlGSGllcFNrTEx4TF85TDBINGRSMklNV01yYi1vZmF5MnNPZWEtY29iekVTb1lGZ0JqbHhkejlELUl3bHJGTkhqSEZyVlluX0JyV1IwOUtXTW1MUQ?oc=5",
+     "region": "Turkey",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "Year-End FX Review: A Major Reversal in Rate Cut Expectations! The U.S. Dollar Stages a Strong Comeback—Is “American Exceptionalism” Making a Return?",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU3VRM2tJbkk2UTJsS2Ffb2pVdV9BQjhYX2NIYW9PZVd2eDZqQl9LSXF2d2lrUTRtV2N5Y3B2UWFmYnVnNzFDR1l3ZThZbU9iUUdLQ0JRcU5PS2dWRWkySVI1bkFkbkVqRXdobmQ5aWswWkxZVGVyby05NjBlemVvajQzNU5QR3hxWURwVnF5WHZxTEluS1E?oc=5",
+     "region": "US",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "TREASURIES-US Treasury yields edge up as inflation data keeps hike bets intact",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZGhZSElDUHdxdGkwY1Z2VFpSWXlkbE5GUzhoLTI3ek5ZbWNqajlBN0o2TmdKRUZHV3lQQ2EzeFBRem10ZjhxOUVwN19XQzNLcHc4bGdhMVlUYXFKdXF1WlBNN0NodkFhUDlGdnpqS1NiS0JfWFhmNU9Pa0Z3Tk81T00yZkZILWxyTEZKdlRrRW5WQ1ZqNjhYdlU2SW5YWFQ2eEhsdXhwT1hZenF3bGlXTzNVUTVtWUsxT1diSHNDNTJQNkI0QklodzBMRQ?oc=5",
+     "region": "US",
+     "date": "2026-12-23"
+    }
+   ],
+   "direction": "up",
+   "verdict": "1 of 5 days fell outside last year's 5th–95th percentile band: Thu 24 Dec (+0.274%).",
+   "generated": "2026-12-26 12:30",
+   "url": "reports/2026-12-24/index.html"
+  },
   {
    "slug": "2026-12-18",
    "week_start": "2026-12-14",
